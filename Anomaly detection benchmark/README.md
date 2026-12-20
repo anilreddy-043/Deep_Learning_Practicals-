@@ -8,6 +8,9 @@ Traditional anomaly detection systems primarily identify visible defects such as
 
 This project explores anomaly detection techniques that identify both visual defects and violations of logical constraints using primarily normal training images.
 
+<img width="1377" height="921" alt="image" src="https://github.com/user-attachments/assets/04c86dea-3ec2-4542-ab2d-b43ec379fe54" />
+
+
 ## 2. Project Objectives
 
 - Detect structural anomalies in industrial products.
