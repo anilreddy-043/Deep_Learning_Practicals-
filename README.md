@@ -124,15 +124,14 @@ jupyter notebook
 
 🎓 B.Tech – Computer Science and Engineering (2026)
 
-💡 Aspiring Data Scientist | Machine Learning | Deep Learning | Python Developer
+💡 Aspiring Data Scientist | Machine Learning Enthusiast | Python Developer
 
-- GitHub: https://github.com/anilreddy-043
-- LinkedIn: https://www.linkedin.com/in/anil-reddy-seelam/
-
-## ⭐ Support
-
-If you find this repository useful for learning Deep Learning, consider giving it a ⭐ star on GitHub.
-
----
-
+<p align="left">
+  <a href="https://github.com/anilreddy-043">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/anil-reddy-seelam/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
 **Learning Deep Learning Through Practical Implementation!**
